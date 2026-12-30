@@ -1,21 +1,21 @@
 # Tmdb Hosts Start
-2600:9000:26bd:6e00:10:db24:6940:93a1              tmdb.org
-2600:9000:2464:ee00:10:fb02:4000:93a1              api.tmdb.org
-2600:9000:2027:800:5:da10:7440:93a1                files.tmdb.org
-2600:9000:2027:c000:e:5373:440:93a1                themoviedb.org
-2600:9000:2464:2c00:c:174a:c400:93a1               api.themoviedb.org
-2600:9000:2027:3800:e:5373:440:93a1                www.themoviedb.org
-2600:9000:20a4:a000:16:e4a1:eb00:93a1              auth.themoviedb.org
-2400:52e0:1a02::876:1                              image.tmdb.org
-2400:52e0:1a02:2::1356:1                           images.tmdb.org
-2600:1404:200:5::173f:e612                         ia.media-imdb.com
-2600:1404:200:5::173f:e612                         ia.media-imdb.com
-2a04:4e42::272                                     f.media-amazon.com
+2600:9000:2004:7000:10:db24:6940:93a1              tmdb.org
+2600:9000:20ef:3e00:10:fb02:4000:93a1              api.tmdb.org
+2600:9000:20be:7c00:5:da10:7440:93a1               files.tmdb.org
+2600:9000:263c:dc00:e:5373:440:93a1                themoviedb.org
+2600:9000:2784:fa00:c:174a:c400:93a1               api.themoviedb.org
+2600:9000:263c:b000:e:5373:440:93a1                www.themoviedb.org
+2600:9000:212d:3c00:16:e4a1:eb00:93a1              auth.themoviedb.org
+2600:9000:263e:c200:14:41bb:de80:93a1              image.tmdb.org
+2400:52e0:1a01::995:1                              images.tmdb.org
+2a04:4e42:600::272                                 ia.media-imdb.com
+2600:9000:212d:5600:1d:d7f6:39d6:dba1              ia.media-imdb.com
+2a04:4e42:600::272                                 f.media-amazon.com
 2606:4700:20::681a:c7e                             images.fanart.tv
-2606:4700:20::681a:c7e                             fanart.tv
+2606:4700:20::681a:d7e                             fanart.tv
 2606:4700:10::6814:e50                             api.trakt.tv
 2606:4700:10::6814:e50                             trakt.tv
-# Update time: 2026-12-30T01:46:23+08:00
+# Update time: 2026-12-30T10:30:06+08:00
 # IPv4 Update url: https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv4
 # IPv6 Update url: https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv6
 # Star me: https://github.com/cnwikee/CheckTMDB
